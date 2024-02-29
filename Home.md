@@ -1,4 +1,4 @@
-**`Required seniority level:`** to execute the tool to generate those different kinds of java-backend-project-skeleton is a `Java Architect` upon finalizing planning phase.
+**`Required seniority level:`** to execute the tool to generate those different kinds of java-backend-project-skeleton is a `Java Architect` upon finalizing the planning phase.
 
 On execution it should generate a java-backend-component with minimal configurations using the cutting edge mostly proven tech.
 
