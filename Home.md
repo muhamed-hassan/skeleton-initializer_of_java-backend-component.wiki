@@ -1,3 +1,5 @@
+![a_dark__brooding_knight_stands_against_a_deep__blo_by_calielalex_dh285cd-pre](https://github.com/user-attachments/assets/d0137a5f-f39d-46ee-a498-a440fd36a89c)
+
 **`Required seniority level:`** to execute the tool to generate those different kinds of java-backend-project-skeleton is a `Java Architect` upon finalizing the planning phase.
 
 On execution, It should generate a **java-backend-component** with minimal configurations using the cutting edge mostly proven tech.
