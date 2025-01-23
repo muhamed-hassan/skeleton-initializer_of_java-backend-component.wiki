@@ -1,3 +1,5 @@
+![knight_by_sandara_d57587j-414w-2x](https://github.com/user-attachments/assets/82569a29-70b4-4c48-af1b-46f7885b5ca0)
+
 Java is installed and system is aware of it by adding the `bin` directory into system-path.
 
 Maven is installed and system is aware of it by adding the `bin` directory into system-path.
