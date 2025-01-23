@@ -1,5 +1,3 @@
-![cage](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component/assets/17825804/d84fba53-b7d0-43ef-87f9-8507672ec35f)
-
 ![UFC-Octagon-2__57610](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component/assets/17825804/2b8c1db6-9c0f-4df6-a384-da6684380cb6)
 
 ***
