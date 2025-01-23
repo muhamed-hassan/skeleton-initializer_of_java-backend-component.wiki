@@ -1,3 +1,5 @@
+![gregor_the_fortress_by_barretfrymire_dglpas3-fullview](https://github.com/user-attachments/assets/2eb5ad63-86da-4d19-883e-e22e66a985e7)
+
 # Instructions:
 
 * Clone this [`repository`](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component).  
