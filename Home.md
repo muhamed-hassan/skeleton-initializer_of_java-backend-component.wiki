@@ -5,3 +5,10 @@
 On execution, It should generate a **java-backend-component** with minimal configurations using the cutting edge mostly proven tech.
 
 **`Command-line utility:`** An executable file made of C++.
+
+***
+***
+
+# FYI / FYA:
+
+This **`Command-line utility`** is an enhancement of [**Spring Boot CLI**](https://docs.spring.io/spring-boot/cli/index.html) towards life needs.
