@@ -22,3 +22,12 @@ Maven is installed and system is aware of it by adding the `bin` directory into 
 * Then execute `mvn clean install` inside project's directory and make sure you have internet connection
 
 * Finally you can open it via Eclipse
+
+***
+***
+
+# References:
+
+* [Architectural components](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components)
+
+* [One system security poc](https://github.com/muhamed-hassan/one_system_security_poc)
