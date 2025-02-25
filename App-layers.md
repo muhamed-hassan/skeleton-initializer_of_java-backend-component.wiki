@@ -5,4 +5,4 @@
 ***
 ***
 
-# [Separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns) design principle is followed HERE.
+# [Separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns), [modularity](https://en.wikipedia.org/wiki/Modularity), [SRP](https://en.wikipedia.org/wiki/Single-responsibility_principle), [KISS](https://en.wikipedia.org/wiki/KISS_principle) designs principles are followed HERE.
