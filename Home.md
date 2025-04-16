@@ -13,4 +13,4 @@ On execution, It should generate a **java-backend-component** with minimal confi
 
 # FYI / FYA:
 
-This **`Command-line utility`** is an enhancement of [**Spring Boot CLI**](https://docs.spring.io/spring-boot/cli/index.html) towards life needs.
+This **`command-line utility`** is an enhancement of [**Spring Boot CLI**](https://docs.spring.io/spring-boot/cli/index.html) towards life needs.
