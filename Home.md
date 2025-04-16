@@ -6,6 +6,8 @@ On execution, It should generate a **java-backend-component** with minimal confi
 
 **`Command-line utility:`** An executable file made of C++.
 
+`TODO:` generate the final version of this command-line utility, and upload it here to be used directly.
+
 ***
 ***
 
