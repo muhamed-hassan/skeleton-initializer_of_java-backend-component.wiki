@@ -8,4 +8,4 @@
   - Add the `bin` directory of **MinGW Compiler** to system-path
   - Move the executable form of this **`command-line utility`** into **C:\Program Files** folder, then add its folder to system-path
 
-* Run from CMD: `skeleton-initializer_of_java-backend-component -project-name=<value> -component-purpose=<value> -output-directory=%cd%`
+* Run from CMD: `skeleton-initializer_of_java-backend-component -component-purpose=web-interface -output-directory=%cd% -project-name=sample-project`
