@@ -8,16 +8,16 @@ Maven is installed and system is aware of it by adding the `bin` directory into 
 
 # Instructions: 
 
-* Generate project's skeleton using this command: `skeleton-initializer_of_java-backend-component -project-name=value -component-purpose=value -output-directory=%cd%` where those 3 args are mandatory as below:
-  - First arg `<project-name>`
-  - Second arg `<component-purpose>`
+* Generate project's skeleton using this command: `skeleton-initializer_of_java-backend-component -component-purpose=web-interface -output-directory=%cd% -project-name=sample-project` where those 3 arguments are mandatory as below:
+  - First argument `<component-purpose>`
     - web-interface
     - web-interface-with-messaging
     - scheduled-jobs
     - scheduled-jobs-with-messaging
     - authentication-component
     - users-administration-component
-  - Third arg `output-directory` where `%cd%` prints the current working directory which means generating the project's skeleton beside the executable
+  - Second argument `output-directory` where `%cd%` prints the current working directory which means generating the project's skeleton beside the executable
+  - Third argument `<project-name>`
 
 * Then execute `mvn clean install` inside project's directory and make sure you have internet connection
 
