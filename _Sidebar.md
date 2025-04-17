@@ -1,1 +1,4 @@
-1. [TODO](https://www.google.com/)
+1. [App layers](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component/wiki/App-layers)
+2. [Prerequisites to be able to import the generated project into your local‐IDE](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component/wiki/Prerequisites-to-be-able-to-import-the-generated-project-into-your-local%E2%80%90IDE)
+3. [Wiring locally generated‐component to git‐server properly](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component/wiki/Wiring-locally-generated%E2%80%90component-to-git%E2%80%90server-properly)
+4. [How to run](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component/wiki/How-to-run)
