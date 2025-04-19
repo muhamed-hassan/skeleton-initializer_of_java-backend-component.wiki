@@ -19,7 +19,7 @@ Maven is installed and system is aware of it by adding the `bin` directory into 
   - Second argument `output-directory` where `%cd%` prints the current working directory which means generating the project's skeleton beside the executable
   - Third argument `<project-name>`
 
-* Then execute `mvn clean install` inside project's directory and make sure you have internet connection
+* Then execute `mvn clean package` inside project's directory and make sure you have internet connection
 
 * Finally you can open it via Eclipse
 
