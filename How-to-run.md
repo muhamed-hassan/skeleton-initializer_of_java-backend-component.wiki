@@ -4,7 +4,7 @@
 
 * Download the executable form of this **`command-line utility`**.  
 
-* **`Environment preparation:`** 
+* **Environment preparation:** 
   - Java is installed and system is aware of it by adding the `bin` directory into system-path.
   - Maven is installed and system is aware of it by adding the `bin` directory into system-path.
   - Add the `bin` directory of **MinGW Compiler** to system-path
