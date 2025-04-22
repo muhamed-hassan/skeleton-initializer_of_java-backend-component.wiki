@@ -9,7 +9,7 @@ On execution, It should generate a **java-backend-component** with minimal confi
 **Run this from the CMD to generate the executable from the source code:** `g++ main.cpp -o skeleton-initializer_of_java-backend-component`
 
 `TODO:` generate the final version of this command-line utility, and upload it here to be used directly.
-  - [Download the command-line utility](https://drive.google.com/file/d/1d-0jvfElCkhY0RDPv2QKgLAGq9IILB7y/view?usp=sharing)
+  - [Download the command-line utility](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component/blob/master/skeleton-initializer_of_java-backend-component.exe)
     - web-interface and web-interface-with-messaging components are done if you want to try the tool partially
 
 ***
