@@ -12,7 +12,7 @@ Maven is installed and system is aware of it by adding the `bin` directory into 
 
 * Then execute `mvn clean package` inside project's directory and make sure you have internet connection
 
-* Finally you can open it via Eclipse
+* Finally you can open it via Eclipse IDE
 
 ***
 ***
