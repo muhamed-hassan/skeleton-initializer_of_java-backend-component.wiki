@@ -7,7 +7,9 @@
 * **Environment preparation:** 
   - [Java](https://drive.google.com/file/d/1_EZR-qYT2aVMNulYElEqoCzYd6YhgoaK/view?usp=sharing) is installed and system is aware of it by adding the `bin` directory into system-path.
   - [Maven](https://github.com/muhamed-hassan/safe_planet/wiki/Prepare-maven-building-tool-in-development-environment) is installed and system is aware of it by adding the `bin` directory into system-path.
-  - Move the executable form of this **`command-line utility`** into **C:\Program Files** folder, then add its folder to system-path
+
+* Navigate to the folder where you have downloaded this **`command-line utility`** using the CMD, so you can use the below command easily.
+  - You shall find the output of this tool beside the executable, then you have to move it to another folder, so you can start working on it.
 
 * Generate project's skeleton using this command: `skeleton-initializer_of_java-backend-component -component-purpose=<component-purpose> -output-directory=%cd% -project-name=<project-name>` where those 3 arguments are mandatory as below:
   - First argument `<component-purpose>`
