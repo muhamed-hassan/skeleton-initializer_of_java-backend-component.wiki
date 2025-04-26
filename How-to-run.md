@@ -10,6 +10,8 @@
 
 * Navigate to the folder where you have downloaded this **`command-line utility`** using the CMD, so you can use the below command easily.
   - You shall find the output of this tool beside the executable, then you have to move it to another folder, so you can start working on it.
+  - ![image 1](https://github.com/user-attachments/assets/79116451-9ca4-4c2c-be08-fd53838b8789)
+  - ![image 2](https://github.com/user-attachments/assets/ffb277e7-083c-4577-9b1e-e33c5d84a207)
 
 * Generate project's skeleton using this command: `skeleton-initializer_of_java-backend-component -component-purpose=<component-purpose> -output-directory=%cd% -project-name=<project-name>` where those 3 arguments are mandatory as below:
   - First argument `<component-purpose>`
