@@ -6,7 +6,7 @@
 
 * **Environment preparation:** 
   - [Java](https://drive.google.com/file/d/1_EZR-qYT2aVMNulYElEqoCzYd6YhgoaK/view?usp=sharing) is installed and system is aware of it by adding the `bin` directory into system-path.
-  - Maven is installed and system is aware of it by adding the `bin` directory into system-path.
+  - [Maven](https://github.com/muhamed-hassan/safe_planet/wiki/Prepare-maven-building-tool-in-development-environment) is installed and system is aware of it by adding the `bin` directory into system-path.
   - Add the `bin` directory of **MinGW Compiler** to system-path
   - Move the executable form of this **`command-line utility`** into **C:\Program Files** folder, then add its folder to system-path
 
