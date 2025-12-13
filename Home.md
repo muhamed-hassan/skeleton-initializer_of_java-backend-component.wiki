@@ -9,12 +9,6 @@ On execution, It should generate a **java-backend-component** with minimal confi
 **Run this from the CMD to generate the executable from the source code:** `g++ main.cpp -o skeleton-initializer_of_java-backend-component`
   - You need to add the `bin` directory of **MinGW Compiler** to system-path
 
-`TODO:` generate the final version of this command-line utility, and upload it here to be used directly.
-  - [Download the command-line utility](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component/blob/master/skeleton-initializer_of_java-backend-component.exe)
-    - web-interface and web-interface-with-messaging components are done if you want to try the tool partially
-    - Right click on the download link => Save link as 
-      - ![image](https://github.com/user-attachments/assets/3f27e212-9820-478b-86ba-7e45249bca89)
-
 ***
 ***
 
