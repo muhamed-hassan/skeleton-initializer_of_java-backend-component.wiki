@@ -1,4 +1,6 @@
-![gregor_the_fortress_by_barretfrymire_dglpas3-fullview](https://github.com/user-attachments/assets/2eb5ad63-86da-4d19-883e-e22e66a985e7)
+![502561568-3c29c461-2317-4e3a-82f1-1bb439776435](https://github.com/user-attachments/assets/20dc10e0-c0e1-41e6-8c42-93f3ae964af7)
+
+***
 
 # Instructions:
 
