@@ -1,3 +1,5 @@
-1. [App layers](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component/wiki/App-layers)
-2. [Wiring locally generated‐component to git‐server properly](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component/wiki/Wiring-locally-generated%E2%80%90component-to-git%E2%80%90server-properly)
-3. [How to run](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component/wiki/How-to-run)
+* [App layers](https://github.com/muhamed-hassan/safe_planet/wiki/Architecture-per-application)
+
+* [Wiring locally generated‐component to git‐server properly](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component/wiki/Wiring-locally-generated%E2%80%90component-to-git%E2%80%90server-properly)
+
+* [How to run](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component/wiki/How-to-run)
