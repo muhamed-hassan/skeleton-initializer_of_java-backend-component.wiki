@@ -15,12 +15,3 @@ On execution, It should generate a **java-backend-component** with minimal confi
 # FYI / FYA:
 
 This **`command-line utility`** is an enhancement of [**Spring Boot CLI**](https://docs.spring.io/spring-boot/cli/index.html) towards life needs.
-
-***
-***
-
-# References:
-
-* [Architectural components](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components)
-
-* [One system security poc](https://github.com/muhamed-hassan/one_system_security_poc)
