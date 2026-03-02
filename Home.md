@@ -1,6 +1,6 @@
 ![a_dark__brooding_knight_stands_against_a_deep__blo_by_calielalex_dh285cd-pre](https://github.com/user-attachments/assets/d0137a5f-f39d-46ee-a498-a440fd36a89c)
 
-**`Command-line utility:`** An executable file made of C++ named as **`sjbc`** that stands for "skeleton of a java backend component"
+**`Command-line utility:`** An executable file made of C++ named as **`pls`** that stands for **project-layout-starter**
 
 **`Required seniority level:`** Java Architect
 
@@ -8,7 +8,7 @@ Java Architect uses this tool to generate different kinds of project-layout-star
 
 On execution, It should generate a specific kind of a project layout starter of a **java-backend-component** with a minimal configurations.
 
-**Run this from the CMD to generate the executable from the source code:** `g++ main.cpp -o sjbc`
+**Run this from the CMD to generate the executable from the source code:** `g++ main.cpp -o pls`
   - You need to add the `bin` directory of **MinGW Compiler** to system-path
 
 ***
