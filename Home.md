@@ -2,9 +2,9 @@
 
 **`Command-line utility:`** An executable file made of C++ named as **`pls`** that stands for **project-layout-starter**
 
-**`Required seniority level:`** Java Architect
+**`Required seniority level:`** `Java Architect`
 
-Java Architect uses this tool to generate different kinds of project-layout-starters upon finalizing the planning phase.
+`Java Architect` uses this tool to generate different kinds of project-layout-starters upon finalizing the planning phase.
 
 On execution, It should generate a specific kind of a project layout starter of a **java-backend-component** with a minimal configurations.
 
