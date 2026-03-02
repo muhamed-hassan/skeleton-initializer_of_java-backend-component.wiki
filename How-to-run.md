@@ -15,7 +15,7 @@
   - ![image 1](https://github.com/user-attachments/assets/79116451-9ca4-4c2c-be08-fd53838b8789)
   - ![image 2](https://github.com/user-attachments/assets/ffb277e7-083c-4577-9b1e-e33c5d84a207)
 
-* Generate project's skeleton using this command: `skeleton-initializer_of_java-backend-component -component-purpose=<component-purpose> -output-directory=%cd% -project-name=<project-name>` where those 3 arguments are mandatory as below:
+* Generate project's layout starter using this command: `pls -component-purpose=<component-purpose> -output-directory=%cd% -project-name=<project-name>` where those 3 arguments are mandatory as below:
   - First argument `<component-purpose>`
     - web-interface
     - web-interface-with-messaging
@@ -23,9 +23,9 @@
     - scheduled-jobs-with-messaging
     - authentication-component
     - users-administration-component
-  - Second argument `output-directory` where `%cd%` prints the current working directory which means generating the project's skeleton beside the executable
+  - Second argument `output-directory` where `%cd%` prints the current working directory which means generating the project's layout starter beside the executable
   - Third argument `<project-name>`
 
-* Then execute `mvn clean package` inside project's directory and make sure you have internet connection
+* Then execute `mvn clean package` inside project's root directory and make sure you have an internet connection
 
 * Finally you can open it via Eclipse IDE
