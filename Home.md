@@ -1,8 +1,6 @@
 ![a_dark__brooding_knight_stands_against_a_deep__blo_by_calielalex_dh285cd-pre](https://github.com/user-attachments/assets/d0137a5f-f39d-46ee-a498-a440fd36a89c)
 
-**`Command-line utility:`** An executable file made of C++.
-
-Project layout starter of a Java backend component (skeleton of java backend component = **`sjbc`**)
+**`Command-line utility:`** An executable file made of C++ named as **`sjbc`** that stands for "skeleton of a java backend component"
 
 **`Required seniority level:`** Java Architect
 
