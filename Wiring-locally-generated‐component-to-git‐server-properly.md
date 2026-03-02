@@ -2,12 +2,12 @@
 
 ***
 
-After using this tool from the CMD, you will get a locally generated-component (Project as an IDE-term).
+After using this tool from the CMD, you will get a locally project-layout-starter for a certain kind of a Java-backend-component.
 
-You have to wire this component with git-server, so developers can start adding code to it incrementally when they start working on the required features as business needs say so.
+You have to wire this component with git-server, so developers can start adding code to it periodically when they start working on the required features as business requirements do.
 
 1. create new git repository on git-server
-2. use the below commands from the project's root directory on your local machine after generating the project's skeleton
+2. use the below commands from the project's root directory on your local machine after generating the project's layout starter
 ```
 git init
 git add .   
