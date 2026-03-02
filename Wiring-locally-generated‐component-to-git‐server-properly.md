@@ -6,12 +6,13 @@ After using this tool from the CMD, you will get a locally project-layout-starte
 
 You have to wire this component with git-server, so developers can start adding code to it periodically when they start working on the required features as business requirements do.
 
-1. create new git repository on git-server
-2. use the below commands from the project's root directory on your local machine after generating the project's layout starter
-```
-git init
-git add .   
-git commit -m "add project's skeleton"   
-git remote add origin git@github.com:<YOUR_GIT_USERNAME>/<REPOSITORY_NAME>.git   
-git push -u origin master
-```
+* create new git repository on git-server
+
+* use the below commands from the project's root directory on your local machine after generating the project's layout starter
+  - ```
+    git init
+    git add .   
+    git commit -m "add project's skeleton"   
+    git remote add origin git@github.com:<YOUR_GIT_USERNAME>/<REPOSITORY_NAME>.git   
+    git push -u origin master
+    ```
