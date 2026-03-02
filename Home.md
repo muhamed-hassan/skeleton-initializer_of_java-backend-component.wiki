@@ -4,7 +4,7 @@
 
 **`Required seniority level:`** Java Architect
 
-Java Architect use this tool to generate different kinds of project-layout-starters upon finalizing the planning phase.
+Java Architect uses this tool to generate different kinds of project-layout-starters upon finalizing the planning phase.
 
 On execution, It should generate a specific kind of a project layout starter of a **java-backend-component** with a minimal configurations using the cutting edge mostly proven technologies.
 
