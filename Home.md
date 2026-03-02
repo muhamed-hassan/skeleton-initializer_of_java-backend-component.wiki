@@ -1,12 +1,16 @@
 ![a_dark__brooding_knight_stands_against_a_deep__blo_by_calielalex_dh285cd-pre](https://github.com/user-attachments/assets/d0137a5f-f39d-46ee-a498-a440fd36a89c)
 
-**`Required seniority level:`** to execute the tool to generate those different kinds of java-backend-project-skeleton is a `Java Architect` upon finalizing the planning phase.
-
-On execution, It should generate a **java-backend-component** with minimal configurations using the cutting edge mostly proven tech.
-
 **`Command-line utility:`** An executable file made of C++.
 
-**Run this from the CMD to generate the executable from the source code:** `g++ main.cpp -o skeleton-initializer_of_java-backend-component`
+Project layout starter of a Java backend component (skeleton of java backend component = **`sjbc`**)
+
+**`Required seniority level:`** Java Architect
+
+Java Architect use this tool to generate different kinds of project-layout-starters upon finalizing the planning phase.
+
+On execution, It should generate a specific kind of a project layout starter of a **java-backend-component** with a minimal configurations using the cutting edge mostly proven technologies.
+
+**Run this from the CMD to generate the executable from the source code:** `g++ main.cpp -o sjbc`
   - You need to add the `bin` directory of **MinGW Compiler** to system-path
 
 ***
