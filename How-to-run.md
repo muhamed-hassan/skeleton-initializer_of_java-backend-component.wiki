@@ -26,6 +26,6 @@
   - Second argument `output-directory` where `%cd%` prints the current working directory which means generating the project's layout starter beside the executable
   - Third argument `<project-name>`
 
-* Then execute `mvn clean package` inside project's root directory and make sure you have an internet connection
+* Then execute `mvn clean install` inside project's root directory and make sure you have an internet connection
 
 * Finally you can open it via Eclipse IDE
