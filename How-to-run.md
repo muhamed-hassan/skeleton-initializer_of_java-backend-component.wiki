@@ -21,8 +21,8 @@
     - web-interface-with-messaging
     - scheduled-jobs
     - scheduled-jobs-with-messaging
-    - authentication-component
-    - users-administration-component
+    - authentication
+    - users-administration
   - Second argument `<project-name>`
 
 * Then execute `mvn clean install` inside project's root directory and make sure you have an internet connection
