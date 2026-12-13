@@ -15,15 +15,15 @@
   - ![image 1](https://github.com/user-attachments/assets/79116451-9ca4-4c2c-be08-fd53838b8789)
   - ![image 2](https://github.com/user-attachments/assets/ffb277e7-083c-4577-9b1e-e33c5d84a207)
 
-* Generate project's layout starter using this command: `pls -component-purpose=<component-purpose> -project-name=<project-name>` where those 2 arguments are mandatory as below:
-  - First argument `<component-purpose>`
+* Generate project's layout starter using this command: `pls -project-name=<project-name> -component-purpose=<component-purpose>` where those 2 arguments are mandatory as below:
+  - First argument `<project-name>`
+  - Second argument `<component-purpose>`
     - web-interface
     - web-interface-with-messaging
     - scheduled-jobs
     - scheduled-jobs-with-messaging
     - authentication
     - users-administration
-  - Second argument `<project-name>`
 
 * Then execute `mvn clean install` inside project's root directory and make sure you have an internet connection
 
