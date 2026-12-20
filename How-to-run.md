@@ -17,15 +17,15 @@
 
 * Generate [project's layout starter](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component/blob/master/pls.exe) using this command: `pls -project-name=<PROJECT-NAME> -component-purpose=<COMPONENT-PURPOSE> -output-directory=<PATH-OF-OUTPUT-DIRECTORY>`.
   - Usage:
-    - First argument `<PROJECT-NAME>`
-    - Second argument `<COMPONENT-PURPOSE>`
+    - First argument `<PROJECT-NAME>`: 10 to 50 letters in a small case separated by dash `-` or underscore `_`
+    - Second argument `<COMPONENT-PURPOSE>`: can have one of the below values
       - web-interface
       - web-interface-with-messaging
       - scheduled-jobs
       - scheduled-jobs-with-messaging
       - authentication
       - users-administration
-    - Third argument `<PATH-OF-OUTPUT-DIRECTORY>`
+    - Third argument `<PATH-OF-OUTPUT-DIRECTORY>`: valid path in your system
 
 * Then execute `mvn clean install` inside project's root directory and make sure you have an internet connection.
 
