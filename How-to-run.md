@@ -30,7 +30,3 @@
 * Then execute `mvn clean install` inside project's root directory and make sure you have an internet connection.
 
 * Finally you can open it via Eclipse IDE.
-
-***
-
-**Hint:** The project layout starter will be generated beside the executable `pls`
