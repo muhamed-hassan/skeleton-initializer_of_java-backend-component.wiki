@@ -6,10 +6,12 @@
 
 `Java Architect` uses this tool to generate different kinds of project-layout-starters upon finalizing the planning phase.
 
+You need to add the `bin` directory of **MinGW Compiler** to system-path to able to call `g++` from your CMD.
+
 On execution, It should generate a specific kind of a project layout starter of a **java-backend-component** with a minimal configurations.
 
 **Run this from the CMD to generate the executable from the source code:** `g++ main.cpp -o pls`
-  - You need to add the `bin` directory of **MinGW Compiler** to system-path
+  - then copy the executable to `C:\skeleton-initializer_of_java-backend-component`
 
 ***
 ***
