@@ -11,6 +11,12 @@
   - [Maven](https://github.com/muhamed-hassan/safe_planet/wiki/Prepare-maven-building-tool-in-development-environment) is installed and system is aware of it by adding the `bin` directory into system-path.
   - Add this to your system path to be able to execute the generated executable from the anywhere using the CMD:
     - `C:\skeleton-initializer_of_java-backend-component`
+  - Create this folder to have the generated project layout starters later.
+    - It matches the output directory in the latter command.
+      - ```
+        cd D:\
+        mkdir skeleton-initializer
+        ```
 
 * Navigate to the folder where you have downloaded this **`command-line utility`** using the CMD, so you can use the below command easily.
   - You shall find the output of this tool beside the executable, then you have to move it to another folder, so you can start working on it.
