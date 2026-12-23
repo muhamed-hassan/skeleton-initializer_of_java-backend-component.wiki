@@ -17,4 +17,4 @@ On execution, It should generate a specific kind of a project layout starter of 
 
 This **`command-line application`** is an enhancement of [**Spring Boot CLI**](https://docs.spring.io/spring-boot/cli/index.html) towards life needs.
 
-This tool can be integrated in a specialized IDE in Java software development as Eclipse to speed up the development process a bit, instead of using it as a command-line tool.
+This tool can be integrated in a specialized IDE in Java software development as Eclipse to speed up the development process a bit, instead of using it as a command-line tool only.
