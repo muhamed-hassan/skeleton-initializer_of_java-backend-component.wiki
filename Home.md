@@ -12,8 +12,10 @@ On execution, It should generate a specific kind of a project layout starter of 
 
 ### Run this from the CMD to generate the executable from the source code:
 
+This adds the latest version of the executable `pls` under this path `C:\skeleton-initializer_of_java-backend-component`.
+
 ```
-`g++ main.cpp -o C:\skeleton-initializer_of_java-backend-component\pls`
+g++ main.cpp -o C:\skeleton-initializer_of_java-backend-component\pls
 ```
 
 ***
