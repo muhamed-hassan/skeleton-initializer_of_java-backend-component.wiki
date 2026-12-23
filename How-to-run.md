@@ -9,13 +9,15 @@
 * **Environment preparation:** 
   - [Java](https://drive.google.com/file/d/1_EZR-qYT2aVMNulYElEqoCzYd6YhgoaK/view?usp=sharing) is installed and system is aware of it by adding the `bin` directory into system-path.
   - [Maven](https://github.com/muhamed-hassan/safe_planet/wiki/Prepare-maven-building-tool-in-development-environment) is installed and system is aware of it by adding the `bin` directory into system-path.
+  - Add this to your system path to be able to execute the generated executable from the anywhere using the CMD:
+    - `C:\skeleton-initializer_of_java-backend-component`
 
 * Navigate to the folder where you have downloaded this **`command-line utility`** using the CMD, so you can use the below command easily.
   - You shall find the output of this tool beside the executable, then you have to move it to another folder, so you can start working on it.
   - ![image 1](https://github.com/user-attachments/assets/79116451-9ca4-4c2c-be08-fd53838b8789)
   - ![image 2](https://github.com/user-attachments/assets/ffb277e7-083c-4577-9b1e-e33c5d84a207)
 
-* Generate [project's layout starter](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component/blob/master/pls.exe) using this command: `pls -project-name=<PROJECT-NAME> -component-purpose=<COMPONENT-PURPOSE> -output-directory=<PATH-OF-OUTPUT-DIRECTORY>`.
+* Generate project's layout starter using this command: `pls -project-name=<PROJECT-NAME> -component-purpose=<COMPONENT-PURPOSE> -output-directory=<PATH-OF-OUTPUT-DIRECTORY>`.
   - Usage:
     - First argument `<PROJECT-NAME>`: 10 to 50 letters in a small case separated by dash `-` or underscore `_`
     - Second argument `<COMPONENT-PURPOSE>`: can have one of the below values
