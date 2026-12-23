@@ -10,8 +10,7 @@ You need to add the `bin` directory of **MinGW Compiler** to system-path to able
 
 On execution, It should generate a specific kind of a project layout starter of a **java-backend-component** with a minimal configurations.
 
-**Run this from the CMD to generate the executable from the source code:** `g++ main.cpp -o pls`
-  - then copy the executable to `C:\skeleton-initializer_of_java-backend-component`
+**Run this from the CMD to generate the executable from the source code:** `g++ main.cpp -o C:\skeleton-initializer_of_java-backend-component\pls`
 
 ***
 ***
