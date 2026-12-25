@@ -35,8 +35,7 @@
       - web-interface-with-messaging
       - scheduled-jobs
       - scheduled-jobs-with-messaging
-      - authentication
-      - users-administration
+      - system-security
     - Third argument `<PATH-OF-OUTPUT-DIRECTORY>`: valid path in your system
   - Sample:
     - ![image](https://github.com/user-attachments/assets/b911386c-9080-4cdd-adc4-45e4c9f31f2c)
